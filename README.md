@@ -45,7 +45,17 @@ Before that I graduated with a **BSc in Applied Computer Science and Data Analyt
 </table>
 
 ### LLMs and RAG
-- [unirag](https://github.com/ChiccoSechi/unirag): RAG over the UniCa CS Master's degree pages, with a crawler, Cloudflare (Workers AI, Vectorize, D1) and a Telegram bot.
+
+<table>
+  <tr>
+    <td width="40%"><a href="https://github.com/ChiccoSechi/unirag"><img src="assets/unirag.png" width="100%" alt="unirag RAG pipeline and Telegram bot"></a></td>
+    <td width="60%">
+      <h3><a href="https://github.com/ChiccoSechi/unirag">unirag</a></h3>
+      <p>RAG over the UniCa CS Master's degree pages, with a crawler, Cloudflare (Workers AI, Vectorize, D1) and a Telegram bot.</p>
+      <p><code>RAG</code> <code>bge-m3</code> <code>Gemma 4</code> <code>Cloudflare</code> <code>Telegram</code></p>
+    </td>
+  </tr>
+</table>
 
 ### Others
 - [SmartFarm](https://github.com/ChiccoSechi/SmartFarm): IoT pipeline with MQTT, Telegraf, InfluxDB, MongoDB and Grafana, in Docker Compose.
