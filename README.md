@@ -2,18 +2,11 @@
 
 I'm currently doing my **MSc in Computer Science** at the **University of Cagliari**, in the *Applied Artificial Intelligence* track, where I'm working on deep learning, NLP, information retrieval and reinforcement learning.
 
-Before that I graduated with a **BSc in Applied Computer Science and Data Analytics** (*Informatica Applicata e Data Analytics*), also at UniCa, focused on machine learning, deep learning, big data and statistics. For my thesis I built [MS-LENSES](https://github.com/ChiccoSechi/MS-LENSES), a pipeline for Multiple Sclerosis lesion segmentation on MRI.
+Before that I graduated with a **BSc in Applied Computer Science and Data Analytics**, also at UniCa, focused on machine learning, deep learning, big data and statistics. For my thesis I built [MS-LENSES](https://github.com/ChiccoSechi/MS-LENSES), a pipeline for Multiple Sclerosis lesion segmentation on MRI.
 
-## 🔍 Interests
+I'm mostly interested in machine learning and deep learning, computer vision and image segmentation, AI for healthcare and medical imaging, and LLMs, RAG and NLP.
 
-- Machine learning and deep learning
-- Computer vision and image segmentation
-- AI for healthcare and medical imaging
-- LLMs, RAG and NLP
-
-## 🛠️ Projects
-
-*You can also find my main projects pinned below.*
+## Projects
 
 ### Computer Vision
 
@@ -53,6 +46,20 @@ Before that I graduated with a **BSc in Applied Computer Science and Data Analyt
       <h3><a href="https://github.com/ChiccoSechi/unirag">unirag</a></h3>
       <p>RAG over the UniCa CS Master's degree pages, with a crawler, Cloudflare (Workers AI, Vectorize, D1) and a Telegram bot.</p>
       <p><code>RAG</code> <code>bge-m3</code> <code>Gemma 4</code> <code>Cloudflare</code> <code>Telegram</code></p>
+    </td>
+  </tr>
+</table>
+
+### Collaborations
+
+<table>
+  <tr>
+    <td width="40%"><a href="https://thisisnotred.pages.dev/"><img src="assets/thisisnotred.png" width="100%" alt="This is not red! home page"></a></td>
+    <td width="60%">
+      <h3><a href="https://github.com/Bacchiu/ThisIsNotRed">This is not red!</a></h3>
+      <p>Project by <a href="https://github.com/Bacchiu">Federico (@Bacchiu)</a>, which I contributed to. A colour vision test you take at home that estimates the type and strength of colour blindness, plus a simulator that shows others how you see colours. 6 languages, works offline, no third-party resources.</p>
+      <p><a href="https://thisisnotred.pages.dev/">Live site</a></p>
+      <p><code>JavaScript</code> <code>HTML/CSS</code> <code>Python</code> <code>Accessibility</code></p>
     </td>
   </tr>
 </table>
